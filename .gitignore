@@ -1,0 +1,28 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+main.js
+main.js.map
+*.js.map
+
+# Where `npm run build:vault` writes to on this machine
+.vault-plugin-dir
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.cache
+
+# Obsidian
+.obsidian/

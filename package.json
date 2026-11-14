@@ -1,0 +1,34 @@
+{
+  "name": "foveafocus",
+  "version": "1.0.0",
+  "description": "Focus-first RSVP speed reader for notes and PDF articles, with strong navigation.",
+  "main": "main.js",
+"scripts": {
+  "dev": "node esbuild.config.mjs",
+  "build": "tsc --noEmit --skipLibCheck && node esbuild.config.mjs production",
+
+  "dev:vault": "node esbuild.config.mjs --vault",
+  "build:vault": "tsc --noEmit --skipLibCheck && node esbuild.config.mjs production --vault",
+
+  "lint": "eslint .",
+  "lint:fix": "eslint . --fix"
+},
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "speed-reading",
+    "rsvp"
+  ],
+  "author": "Alireza RS",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^16.11.6",
+    "esbuild": "0.17.3",
+    "eslint": "^9.39.1",
+    "eslint-plugin-obsidianmd": "^0.6.0",
+    "obsidian": "latest",
+    "tslib": "2.4.0",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.46.3"
+  }
+}

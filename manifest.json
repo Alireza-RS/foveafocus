@@ -1,0 +1,10 @@
+{
+  "id": "foveafocus",
+  "name": "FoveaFocus",
+  "version": "1.0.0",
+  "minAppVersion": "1.1.7",
+  "description": "Focus-first RSVP speed reader for notes and PDF articles, with strong navigation.",
+  "author": "Alireza-RS",
+  "authorUrl": "https://github.com/Alireza-RS",
+  "isDesktopOnly": false
+}
